@@ -1,0 +1,3 @@
+#!/bin/zsh
+cd "$HOME/Downloads/aircursor-master/src"
+exec "$HOME/Downloads/aircursor-master/.venv/bin/python" main.py
